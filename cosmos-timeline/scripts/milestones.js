@@ -1,4 +1,5 @@
 
+
 export const periods = [
   { id: "beginning", title: "Khởi đầu (1957-1969)" },
   { id: "stations-shuttle", title: "Trạm vũ trụ và tàu con thoi (1970-1990)" },

@@ -1,7 +1,10 @@
 
 export const NASA_API_KEY = "rmBgBdF7k7Jg8WDMTMdK7hRg8c88RkhdPBJFQKTG";
 
-// Đổi nền navbar khi cuộn trang.
+
+export const TRANSLATE_EMAIL = "";
+
+
 addEventListener("scroll", () => {
   const navbar = document.querySelector(".navbar");
   if (!navbar) return;
@@ -24,6 +27,7 @@ window.signIn = () => {
   location.href = "./login.html";
 };
 
+
 const avatarContainer = document.querySelector("#avatar-action-container");
 
 if (avatarContainer) {
@@ -38,7 +42,7 @@ if (avatarContainer) {
         <div class="popup">
           <button class="action-button" onclick="handleSignOut()">
             <i class="fa-solid fa-right-from-bracket"></i>
-            <span> Logout</span>
+            <span> Đăng xuất</span>
           </button>
         </div>
       </div>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tìm kiếm - Cosmos Timeline</title>
+    <link rel="shortcut icon" href="../assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="../styles/main.css" />
+    <link rel="stylesheet" href="../styles/search.css" />
+  </head>
+  <body>
+    <div class="backdrop"><img src="../assets/loading.svg" alt="" /></div>
+    <div class="navbar">
+      <a href="./index.html" style="height: 100%; width: auto; font-size: 30px; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif">
+        <span>Cosmos <span style="color: var(--red)">Timeline</span></span>
+      </a>
+      <div style="display: flex; gap: 15px">
+        <a href="./search.html"><i style="font-size: 25px" class="fa-solid fa-magnifying-glass"></i></a>
+        <a href="./favorites.html"><i style="font-size: 25px" class="fa-regular fa-heart"></i></a>
+        <div id="avatar-action-container"></div>
+      </div>
+    </div>
+
+    <main>
+      <form method="get">
+        <h1>Tìm cột mốc khám phá vũ trụ</h1>
+        <div>
+          <button type="submit"><i style="font-size: 25px" class="fa-solid fa-magnifying-glass"></i></button>
+          <input name="q" id="q" type="text" placeholder="Tìm theo tên, quốc gia..." autocomplete="off" />
+        </div>
+        <div class="filters">
+          <select name="decade" id="decade"></select>
+          <select name="country" id="country"></select>
+        </div>
+      </form>
+      <div id="movie-grid"></div>
+    </main>
+
+    <footer>
+      <p>Bản quyền &copy; Cosmos Timeline</p>
+      <div>
+        <p>Liên hệ:</p>
+        <a target="_blank" rel="noopener noreferrer" href="#"><i class="fa-brands fa-github"></i></a>
+        <a target="_blank" rel="noopener noreferrer" href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a target="_blank" rel="noopener noreferrer" href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script type="module" src="../scripts/config.js"></script>
+    <script type="module" src="../scripts/search.js"></script>
+  </body>
+</html>
